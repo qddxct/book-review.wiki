@@ -160,9 +160,8 @@
           </td>
         <td>  
          1，love is a circle! 在我的旅行中经常被各种各样的人无私的帮助，最好的回报方式应该是把这种爱传递下去，去帮助更多的人，因为爱是一种可以循环的能量。在旅行中发现爱，传递哎，这是否应该成为每个旅行者的信仰？
-2，“live the life you love,Love the life you live。” <br/>
-   "太阳落山了"<br/>
-   "大雪落下来了”<br/>
+2，“ L i v e  t h e  l i f e  y o u  l o v e . L o v e  t h e  l i f e  y o u  l i v e . ” <br/>
+ “太阳落山了 ，大雪落下来了 ，大饼烙好了 ，有人要抒情了 ，让他们去抒吧 。我肚子饿了 ，我要吃大饼 !我要吃大饼 ！ ！我要吃大饼 ！ ！ ！ ”
 
 		</td>
 </tr>
